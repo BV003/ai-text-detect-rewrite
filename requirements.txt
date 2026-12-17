@@ -8,3 +8,6 @@ scikit-learn>=1.4
 datasets>=2.20         # training only
 pyarrow>=15            # building the RAID splits
 accelerate>=1.0        # training only (HF Trainer)
+peft>=0.22             # rewriter LoRA adapters
+huggingface_hub>=0.30  # downloading the adapters
+# Optional on CUDA, ~4x faster Qwen3.5 training: flash-linear-attention==0.6.1, causal-conv1d==1.7.0

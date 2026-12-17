@@ -1,0 +1,25 @@
+{
+  "method": "sft",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "adapter_path": "results/sft_v3_run1/best",
+  "adapter_sha256": "40ba96f144ae2ccf3a6093e95f914248c56e87e2de4e6ea73a66ecfef789ea83",
+  "merged_first_adapter_path": null,
+  "merged_first_adapter_sha256": null,
+  "prompt": "Paraphrase the paragraph so that it reads like a person wrote it. Vary sentence length and structure, and replace stock phrases with plain wording. Keep one sentence in your version for each sentence in the original. Keep every fact: the same people, places, numbers, dates, quotations (word for word), negations and who said what. Do not add, explain, or leave out information. Keep the same paragraph and line breaks as the original. Return only the paraphrased paragraph.",
+  "generation": {
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "repetition_penalty": 1.05
+  },
+  "enable_thinking": false,
+  "sources_sha256": "8748316463e104232876bfa6b781ffb584762974a3b50468d644febc46fc944c",
+  "device_type": "mps",
+  "dtype": "torch.float16",
+  "batch": 8,
+  "packages": {
+    "transformers": "5.3.0",
+    "torch": "2.15.0",
+    "peft": "0.22.0"
+  }
+}

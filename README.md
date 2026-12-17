@@ -10,10 +10,15 @@ has two parts:
 1. **Detector**: a fine-tuned DeBERTa-v3-base classifier that outputs P(AI-generated) for a piece
    of text. It is trained on MAGE and evaluated in-distribution, on unseen generators and
    paraphrased text (MAGE OOD), and on other generators, domains and adversarial attacks (RAID).
-2. **Rewriter** (Zhelin Li, developed separately): a Qwen3.5-2B model that rewrites AI text so
-   detectors no longer flag it while keeping the meaning (prompting, best-of-N, SFT, DPO). Its
-   outputs are scored here as a stress test, on our detector and on an independent one the
-   rewriter never saw (see "Stress test: rewritten AI text").
+2. **Rewriter**: Qwen3.5-2B with LoRA, trained with SFT and then DPO, that rewrites AI text so
+   the detector no longer flags it while keeping the meaning. It is compared with prompt-only
+   rewriting and best-of-N selection (see "Rewriter" below), and its outputs are scored as a stress
+   test, on our detector and on an independent one the rewriter never saw (see "Stress test:
+   rewritten AI text").
+
+Goal for the rewriter: beat the prompt-only baseline on rewrites that both evade the detector and
+keep the meaning. SFT + DPO gets 118 such rewrites out of 271 detected test passages, against 13 for
+the prompt-only baseline.
 
 ## Repository Structure
 
@@ -21,8 +26,8 @@ has two parts:
 ├── README.md
 ├── requirements.txt
 ├── src/
-│   ├── main.py             # entry point: predict / data / train / baselines
-│   ├── model.py            # Detector class: load model, score(texts) -> P(AI)
+│   ├── main.py             # entry point: predict / rewrite / data / train / baselines / rewriter-*
+│   ├── model.py            # Detector: score(texts) -> P(AI); Rewriter: rewrite(texts)
 │   ├── utils.py            # data loading and metrics (acc, F1, AUROC, TPR@1%FPR)
 │   ├── build_dataset.py    # download MAGE + RAID, build splits
 │   ├── train_detector.py   # fine-tune and evaluate DeBERTa
@@ -30,12 +35,19 @@ has two parts:
 │   ├── baseline_ppl.py     # GPT-2 perplexity baseline
 │   ├── baseline_roberta.py # off-the-shelf ChatGPT-detector-RoBERTa on the same splits
 │   ├── build_rewriter_data.py  # AI source passages for training the rewriter
-│   └── eval_stress.py      # score rewritten text (stress test) with frozen detectors
+│   ├── eval_stress.py      # score rewritten text (stress test) with frozen detectors
+│   ├── rewriter_config.py  # rewriter prompt, decoding and SFT/DPO hyperparameters
+│   ├── rewriter_train_sft.py   # stage 1: LoRA SFT of Qwen3.5-2B
+│   ├── rewriter_train_dpo.py   # stage 2: DPO on top of the SFT adapter
+│   ├── rewriter_generate.py    # rewrite a jsonl with one method (prompt, best-of-N, SFT, SFT + DPO)
+│   └── rewriter_eval.py        # test-set table: detection, meaning kept, evade + keep
 ├── data/                   # placeholder; built by `main.py data`, not in git
+│   └── rewriter_pairs/     # rewriter SFT and DPO training pairs, dev sources (in git)
 ├── splits/v1/              # ids of every sample in each split
 ├── checkpoints/            # placeholder for model weights (see Pre-trained Model)
-├── demo/                   # demo.py + sample inputs
+├── demo/                   # demo.py (detector), rewriter_demo.py (rewriter) + sample inputs
 ├── results/                # metrics (results.json) and per-sample predictions
+│   └── rewriter/           # test rewrites, meaning reviews, training logs, dev results
 └── slurm/                  # job scripts used on UW Hyak (Klone)
 ```
 
@@ -47,7 +59,9 @@ python -m venv .venv && source .venv/bin/activate     # or a conda env, Python 3
 pip install -r requirements.txt
 ```
 
-A GPU is only needed for training. Inference and the demo run on CPU or Apple MPS.
+A GPU is only needed for training. The detector demo runs on CPU or Apple MPS. The rewriter demo
+downloads Qwen3.5-2B (about 4.5 GB) and runs on a CUDA GPU or Apple MPS (about 1 minute on an M-series
+Mac); it also runs on CPU, slowly.
 
 ## How to Run the Demo
 
@@ -58,6 +72,39 @@ python demo/demo.py
 This downloads the trained detector from the Hugging Face Hub, scores the six texts in
 `demo/samples.jsonl` (three human-written classics, three typical chatbot paragraphs), and writes
 `results/demo/predictions.jsonl`. To use a local copy instead: `python demo/demo.py --model checkpoints/deberta_v2/best`.
+
+### Rewriter demo
+
+```
+python demo/rewriter_demo.py
+```
+
+This downloads Qwen3.5-2B and the rewriter's LoRA adapters from the Hugging Face Hub, rewrites the three
+AI samples in `demo/samples.jsonl` with the SFT + DPO rewriter, scores each original and rewrite with the
+detector, and writes `results/demo/rewrites.jsonl`. Use `--method prompt` for the prompt-only baseline, or
+`--adapters checkpoints/rewriter` for a local copy of the adapters.
+
+Expected output (Apple MPS, float16; P(AI) can differ slightly on other devices):
+
+```
+=== ai_exercise
+--- original  (P(AI) 0.9994, AI)
+Regular exercise offers numerous benefits for both physical and mental health. It strengthens the
+cardiovascular system, improves muscle tone, and helps maintain a healthy weight. ...
+--- rewrite   (P(AI) 0.9775, human)
+Exercise boosts physical and mental health. It strengthens the heart, improves muscle tone and helps
+keep weight healthy. Physical activity also releases endorphins that lower stress and improve mood.
+Even a short daily workout can yield substantial long-term gains in well-being.
+...
+id               P(AI) before  P(AI) after
+ai_remote_work         0.9995       0.9949
+ai_exercise            0.9994       0.9775
+ai_climate             0.9998       0.9995
+
+flagged before: 3/3, after: 1/3 (threshold 0.997); wrote .../results/demo/rewrites.jsonl
+```
+
+To rewrite your own text: `python src/main.py rewrite "Your AI-written paragraph."`
 
 To score your own text:
 
@@ -93,7 +140,18 @@ det = Detector("eep596-ai-text/deberta-v3-ai-detector")
 det.score(["some text"])   # [P(AI)]; label as AI if >= THRESHOLD (0.997)
 ```
 
-With transformers 4.x, load the tokenizer with
+**Rewriter: https://huggingface.co/eep596-ai-text/qwen3.5-2b-rewriter-lora** (two LoRA adapters for
+[Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) at revision `15852e8c`: `sft_v3/` and `dpo_v2/`).
+
+```python
+import sys; sys.path.insert(0, "src")
+from model import Rewriter
+rw = Rewriter("sft_dpo")       # base model + SFT adapter (merged) + DPO adapter
+rw.rewrite(["some AI-written paragraph"])
+```
+
+The rewriter needs transformers 5.x (Qwen3.5 support).
+With transformers 4.x, load the detector's tokenizer with
 `AutoTokenizer.from_pretrained(repo, extra_special_tokens={})` (the model was saved with 5.x).
 
 ## Training and Reproducibility
@@ -197,6 +255,101 @@ to missed:
   `data/stress_test/detector_eval_test_v1/`; new `<method>.jsonl` files there are picked up by rerunning
   `stress-test`.
 
+## Rewriter
+
+The rewriter takes an AI-written passage and rewrites it so that the detector (DeBERTa above, threshold 0.997) no
+longer flags it, without changing the meaning. All methods use Qwen3.5-2B and the same system prompt
+(`src/rewriter_config.py`).
+
+| Method | What it does |
+|---|---|
+| `prompt` | base model, prompt only, greedy decoding |
+| `prompt_sampled` | base model, prompt only, one sampled rewrite |
+| `best_of_n` | 8 sampled candidates; keep the lowest-P(AI) one that passes the meaning review (white-box: uses our detector) |
+| `sft` | LoRA SFT adapter, greedy |
+| `sft_dpo` | SFT adapter merged, plus a DPO LoRA adapter, greedy (final rewriter) |
+
+### Training data (`data/rewriter_pairs/`)
+
+All rewriter training text comes from MAGE `train.csv`; development uses MAGE `valid.csv`; the test set (`test_v1`)
+comes only from the detector's evaluation splits. Training sources are checked for no overlap with the test
+passages (including shared 8-grams).
+
+- **SFT, 494 pairs** (`sft_pairs.jsonl`). Input: a real AI passage from MAGE train (10 domains x 50, many
+  generators, 70-250 words, all flagged by the detector). Target: a shorter rewrite of it, written by a stronger
+  LLM, that keeps every name, number, quotation and negation. Every pair was checked for meaning (NLI in both
+  directions; NLI failures and a random sample of passes went to a blind review); 494 of 500 were kept. Targets
+  were not required to evade the detector: SFT teaches the rewriting style, DPO adds the detector signal.
+- **DPO, 555 pairs** (`dpo_pairs.jsonl`) over 264 other MAGE train passages. Chosen: a rewrite that keeps the
+  meaning, preferably one the detector does not flag (176 are the SFT model's own samples, 379 are stronger
+  off-policy rewrites). Rejected: a rewrite that changed the meaning (257), the unchanged input (264), or a
+  meaning-preserving rewrite the detector still flags (34).
+- **Dev set, 200 passages** (`dev_sources.jsonl`): AI text from MAGE valid, used for every development decision.
+
+### Training (`src/rewriter_config.py`)
+
+```
+python src/main.py rewriter-sft                  # -> checkpoints/rewriter/sft_v3/{best,last}
+python src/main.py rewriter-dpo --no-grad-ckpt   # -> checkpoints/rewriter/dpo_v2/{best,last} (defaults to the Hub SFT adapter)
+python src/main.py rewriter-generate --method sft_dpo --input results/rewriter/test_v1/prompt.jsonl \
+    --text-field orig --out results/rewriter/my_sft_dpo.jsonl --adapters <folder with sft_v3/ and dpo_v2/>
+python src/main.py rewriter-eval                 # -> results/rewriter/summary.json
+```
+
+| Setting | SFT | DPO |
+|---|---|---|
+| start from | Qwen3.5-2B @ `15852e8c` | Qwen3.5-2B with the SFT adapter merged (also the frozen reference) |
+| LoRA | r 16, alpha 32, dropout 0.05 | r 16, alpha 32, dropout 0 |
+| LoRA targets | q/k/v/o, linear-attention and MLP projections of every layer | same |
+| pairs (train / dev) | 444 / 50, split by source | 497 / 58, split by source |
+| epochs / optimizer steps | 2 / 56 | 2 / 126 |
+| learning rate | 2e-4, 6% warmup, linear decay | 2e-5, 10% warmup, linear decay |
+| pairs per step | 16 | 8 |
+| loss | NLL on target tokens | DPO (beta 0.1) + 1.0 x NLL on the chosen rewrite |
+| max length | 1024 tokens | 1024 tokens |
+| checkpoint | lowest dev loss (epoch 1) | lowest dev loss (epoch 2, dev preference accuracy 0.90) |
+| hardware | Apple M-series (MPS, bf16), 28 min | Colab L4 (bf16), 9 min |
+
+Decoding: greedy with repetition penalty 1.05 and at most 512 new tokens; sampled methods use temperature 0.7,
+top-p 0.8, top-k 20. Seed 596 throughout.
+
+What did not work, measured on the dev set (share of the 200 dev passages still flagged; the originals: 92.5%):
+
+| Version | Still flagged | What happened |
+|---|---|---|
+| prompt only | 88.5% | prompting alone barely moves the detector |
+| SFT v1 | not used | inputs were AI-style rewrites of human text, but the detector saw only 19% of them as AI |
+| SFT v2 | 89.5% | inputs were Qwen paraphrases; on real AI text the model mostly copied its input |
+| **SFT v3** | **51.5%** | real AI text in, meaning-preserving shorter rewrite out |
+| DPO v1 | 87.0% | collapsed into copying: most rejected rewrites were meaning errors, so copying was "safe" |
+| **DPO v2** | **46.0%** | the unchanged input added as a rejected answer, plus an NLL term on the chosen answer |
+
+Small probes on 20 dev passages explain the design: faithful paraphrasing evaded the detector on 1 of 20, while
+removing redundant content evaded it on 8. Per-passage dev rewrites and scores are in `results/rewriter/dev/`.
+
+### Results on the test set
+
+300 AI test passages (MAGE test, MAGE OOD GPT-4, RAID OOD); 271 are flagged before rewriting. Every rewrite of every
+method got a blind meaning review (same / different, rubric in `results/rewriter/README.md`).
+`python src/main.py rewriter-eval` reproduces this table from the files in `results/`:
+
+| Method | Still flagged | Meaning kept | Evade + keep meaning (of 271) |
+|---|---|---|---|
+| Original AI text | 90.3% | | |
+| prompt | 84.7% | 71% | 13 |
+| prompt_sampled | 83.3% | 69% | 15 |
+| best_of_n (white-box) | 78.0% | by design (45/50 on a blind re-check) | 40 |
+| sft | 48.3% | 64% | 79 |
+| **sft_dpo** | **39.3%** | **75%** | **118** |
+
+- SFT + DPO beats every baseline on the main count, and keeps the meaning more often than SFT alone
+  (McNemar p = 0.0004; evade + keep: p < 0.001).
+- The independent RoBERTa detector, never used to build the rewriter, also drops from 68% to 38% detected
+  (see "Stress test" above), so the gain is not specific to our detector.
+- AUROC of our detector against the 300 human test passages falls from 0.971 to 0.794; TPR at 1% FPR from 0.56 to 0.08.
+- Limitations: the trained rewriters mostly shorten the text (BERTScore recall 0.55 for SFT + DPO,
+  `results/rewriter/bertscore.json`); meaning still changes in 25% of rewrites; books, poetry and dialogue stay hard.
+
 ## Data
 
 Built from two public datasets, no copies are redistributed.
@@ -263,6 +416,9 @@ RAID has no label column; `model == "human"` marks human-written text.
   [GPT-2](https://huggingface.co/gpt2) for the perplexity baseline,
   [Hello-SimpleAI/chatgpt-detector-roberta](https://huggingface.co/Hello-SimpleAI/chatgpt-detector-roberta) as an
   independent detector.
-- Libraries: PyTorch, Hugging Face Transformers and Datasets, scikit-learn.
-- Compute: UW Hyak (Klone).
+- Rewriter base model: [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B).
+- Libraries: PyTorch, Hugging Face Transformers, Datasets and PEFT, scikit-learn.
+- The rewriter's SFT targets, its off-policy DPO rewrites and the blind meaning reviews were written with
+  Anthropic's Claude, following the rules in `results/rewriter/README.md`.
+- Compute: UW Hyak (Klone), Google Colab (L4) and a local Apple-silicon Mac.
 - EE P 596 instruction team for feedback on the proposal.

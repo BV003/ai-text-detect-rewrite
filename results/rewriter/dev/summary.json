@@ -1,0 +1,13 @@
+{
+  "detector": "eep596-ai-text/deberta-v3-ai-detector@1583969a989558e93433f0d7f190a3759553a956",
+  "threshold": 0.997,
+  "n": 200,
+  "still_flagged": {
+    "original": 0.925,
+    "prompt": 0.885,
+    "sft_v2": 0.895,
+    "sft_v3": 0.515,
+    "dpo_v1": 0.87,
+    "dpo_v2": 0.46
+  }
+}

@@ -19,6 +19,7 @@ logs/
 # large / local artifacts (placeholder READMEs are kept)
 data/*
 !data/README.md
+!data/rewriter_pairs/
 checkpoints/*
 !checkpoints/README.md
 results/*/checkpoint-*/
