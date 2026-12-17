@@ -1,0 +1,6 @@
+{"id": "human_austen", "label": "human", "pred": "human", "p_ai": 0.0368}
+{"id": "human_darwin", "label": "human", "pred": "human", "p_ai": 0.317}
+{"id": "human_lincoln", "label": "human", "pred": "human", "p_ai": 0.1357}
+{"id": "ai_remote_work", "label": "AI", "pred": "AI", "p_ai": 0.9995}
+{"id": "ai_exercise", "label": "AI", "pred": "AI", "p_ai": 0.9994}
+{"id": "ai_climate", "label": "AI", "pred": "AI", "p_ai": 0.9998}

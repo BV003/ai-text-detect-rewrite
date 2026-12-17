@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+wandb/
+logs/
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.mp4
+*.mov
+.vscode/
+.idea/
+.claude/
+
+# large / local artifacts (placeholder READMEs are kept)
+data/*
+!data/README.md
+checkpoints/*
+!checkpoints/README.md
+results/*/checkpoint-*/
+results/*/best/
+
+# internal notes (kept locally, not published)
+log.md
+TODO.md
+Project.md
+Resources.md
+meeting/
+plan/
+proposal/

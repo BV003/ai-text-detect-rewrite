@@ -1,0 +1,10 @@
+torch>=2.4
+transformers>=5.0      # 4.x also works for inference: see README
+tokenizers>=0.21
+sentencepiece          # DeBERTa-v3 tokenizer
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+datasets>=2.20         # training only
+pyarrow>=15            # building the RAID splits
+accelerate>=1.0        # training only (HF Trainer)
