@@ -20,7 +20,7 @@ only: nothing was trained, tuned or selected on it.
 
 ## Meaning review
 
-Each rewrite was shown next to its source, without the method name, in shuffled batches of 20, and judged by an
+Each rewrite was shown next to its source, without the method name, in shuffled batches of 20, and judged by a
 stronger LLM acting as reviewer, with this rubric:
 
 > Does the target MEAN THE SAME as the source?
