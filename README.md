@@ -419,6 +419,6 @@ RAID has no label column; `model == "human"` marks human-written text.
 - Rewriter base model: [Qwen/Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B).
 - Libraries: PyTorch, Hugging Face Transformers, Datasets and PEFT, scikit-learn.
 - The rewriter's SFT targets, its off-policy DPO rewrites and the blind meaning reviews were written with
-  Anthropic's Claude, following the rules in `results/rewriter/README.md`.
+  a stronger LLM, following the rules in `results/rewriter/README.md`.
 - Compute: UW Hyak (Klone), Google Colab (L4) and a local Apple-silicon Mac.
 - EE P 596 instruction team for feedback on the proposal.
