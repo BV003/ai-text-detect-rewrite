@@ -55,7 +55,7 @@ the prompt-only baseline.
 
 ```
 git clone https://github.com/BV003/ai-text-detect-rewrite.git && cd ai-text-detect-rewrite
-python -m venv .venv && source .venv/bin/activate     # or a conda env, Python 3.10+
+python -m venv .venv && source .venv/bin/activate     # or a conda env, Python 3.11+
 pip install -r requirements.txt
 ```
 
