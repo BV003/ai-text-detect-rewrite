@@ -60,8 +60,9 @@ pip install -r requirements.txt
 ```
 
 A GPU is only needed for training. The detector demo runs on CPU or Apple MPS. The rewriter demo
-downloads Qwen3.5-2B (about 4.5 GB) and runs on a CUDA GPU or Apple MPS (about 1 minute on an M-series
-Mac); it also runs on CPU, slowly.
+downloads Qwen3.5-2B once (about 4.5 GB) and runs on a CUDA GPU or Apple MPS (about 1 minute on an M-series
+Mac after the download); it also runs on CPU, slowly. Messages that `causal_conv1d` or `flash-linear-attention`
+fall back to the PyTorch implementation are expected without those optional CUDA kernels.
 
 ## How to Run the Demo
 
