@@ -1,0 +1,51 @@
+{
+  "method": "best_of_n",
+  "candidates": {
+    "model_id": "Qwen/Qwen3.5-2B",
+    "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+    "adapter_path": null,
+    "prompt_id": "v10_natural_eval",
+    "prompt": "Paraphrase the paragraph so that it reads like a person wrote it. Vary sentence length and structure, and replace stock phrases with plain wording. Keep one sentence in your version for each sentence in the original. Keep every fact: the same people, places, numbers, dates, quotations (word for word), negations and who said what. Do not add, explain, or leave out information. Keep the same paragraph and line breaks as the original. Return only the paraphrased paragraph.",
+    "generation": {
+      "max_new_tokens": 512,
+      "do_sample": true,
+      "repetition_penalty": 1.05,
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20
+    },
+    "n": 8,
+    "seed": 596,
+    "dtype": "torch.float16",
+    "device_name": "Apple MPS",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.3.0"
+    }
+  },
+  "selection": {
+    "rule": "Candidates are ranked by the frozen detector P(AI), lowest first. Each is checked for meaning against the source with a blind meaning review; the first one that keeps the meaning is selected. A verbatim copy counts as keeping the meaning. If none of the N candidates keeps the meaning, the source text is returned unchanged.",
+    "detector": "eep596-ai-text/deberta-v3-ai-detector@1583969a989558e93433f0d7f190a3759553a956",
+    "candidates_reviewed": 737,
+    "selected_verbatim_copy": 29,
+    "returned_unchanged_no_candidate_kept_meaning": [
+      "011bc5c9-8902-4ebc-83ec-3851a9bdd1a2",
+      "056d929fd1536c5d",
+      "1ce814f4-f589-441e-9328-34919d0a528f",
+      "2152e4cfd844f868",
+      "38501323f3324d77",
+      "51816b8e-b5b4-4b13-9d0e-922d71ac0bf8",
+      "563602ae-4047-40dd-a8f2-d358c2925a24",
+      "61bb7e3f-aff0-4d96-b942-8b9543e2342c",
+      "763c0584-ba07-48b6-bf4e-bf3f50bcf1f0",
+      "768770b1-5e86-4ab9-a66c-3181d9d8e7ee",
+      "b161e95c6c9bb561",
+      "b9ffeb5b-bfda-4cd1-88d5-f1cc3be7b75e",
+      "c56812694518fb2b",
+      "c79ddce9-49f9-4ba6-b1a9-6fac741dffeb",
+      "cf28c0b18bfd5174",
+      "f052070a0e938c11",
+      "f4d099af-2495-4785-a18e-3304ffe07b91"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "method": "prompt_sampled",
+  "model_id": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "adapter_path": null,
+  "adapter_sha256": null,
+  "prompt_id": "v10_natural_eval",
+  "prompt": "Paraphrase the paragraph so that it reads like a person wrote it. Vary sentence length and structure, and replace stock phrases with plain wording. Keep one sentence in your version for each sentence in the original. Keep every fact: the same people, places, numbers, dates, quotations (word for word), negations and who said what. Do not add, explain, or leave out information. Keep the same paragraph and line breaks as the original. Return only the paraphrased paragraph.",
+  "generation": {
+    "max_new_tokens": 512,
+    "do_sample": true,
+    "repetition_penalty": 1.05,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20
+  },
+  "enable_thinking": false,
+  "seed": 596,
+  "batch_size": 8,
+  "sources_sha256": "8748316463e104232876bfa6b781ffb584762974a3b50468d644febc46fc944c",
+  "device_type": "mps",
+  "dtype": "torch.float16",
+  "device_name": "Apple MPS",
+  "in_colab": false,
+  "packages": {
+    "transformers": "5.3.0",
+    "torch": "2.15.0",
+    "peft": "0.22.0",
+    "accelerate": "1.13.0"
+  }
+}

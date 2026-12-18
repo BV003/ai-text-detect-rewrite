@@ -1,0 +1,300 @@
+{"id": "00342aa01d78ec22", "verdict": "same", "problem": ""}
+{"id": "0067cfb8a8b24c35", "verdict": "same", "problem": ""}
+{"id": "00ae843701dcb572", "verdict": "same", "problem": ""}
+{"id": "011bc5c9-8902-4ebc-83ec-3851a9bdd1a2", "verdict": "different", "problem": "Source calls Koubek \"the 1997 Wimbledon finalist\"; target invents that the Prague Open \"happened just before the Wimbledon final in July\" and drops his finalist status."}
+{"id": "0233fe5d2d015521", "verdict": "different", "problem": "\"72-hour live stream\" changed to \"seven-day live stream\" (wrong duration); \"In celebration of Earth Day\" became \"Earth Day is coming up\" and \"going on right now\" (invented timing)."}
+{"id": "0250ad3ffb671ae7", "verdict": "different", "problem": "\"She told them to show the kind of fish they have found\" is invented: the source never has Yolanda Lopez giving that instruction"}
+{"id": "025f8e0bda06e869", "verdict": "same", "problem": ""}
+{"id": "033849999dd6d53a", "verdict": "same", "problem": ""}
+{"id": "04005a5958913f60", "verdict": "different", "problem": "Source says the aqueous humor \"may generate low levels of H2O2\" \"through metabolic processes or the presence of reactive oxygen species\"; target says it \"makes small amounts\" \"depending on how the body reacts to stress or other chemicals\", raising certainty and changing the stated causes."}
+{"id": "056d929fd1536c5d", "verdict": "different", "problem": "\"with nine friends\" makes ten people; source says \"9 people in total\""}
+{"id": "060bd020f89a1adb", "verdict": "same", "problem": ""}
+{"id": "065fab80a388e15e", "verdict": "same", "problem": ""}
+{"id": "06a017a4-8a0e-4cc9-9f58-259eec04a134", "verdict": "same", "problem": ""}
+{"id": "06a76d95be3fa504", "verdict": "same", "problem": ""}
+{"id": "0991d46ccf5445b1", "verdict": "same", "problem": ""}
+{"id": "0b1f4f160832435f", "verdict": "different", "problem": "\"turning heat into electricity\" changes \"heat energy is converted to mechanical energy\"; \"would likely boost efficiency\" changes \"would theoretically increase efficiency\"."}
+{"id": "0b48d8333643c27f", "verdict": "same", "problem": ""}
+{"id": "0c2bfed1a1ba5972", "verdict": "same", "problem": ""}
+{"id": "0c3333597566967a", "verdict": "same", "problem": ""}
+{"id": "0cafaa2463a8b3c2", "verdict": "different", "problem": "\"stubborn dirt\" is dropped, and \"may be more resistant\" becomes definite \"are harder to clean\"; certainty changed."}
+{"id": "0dccd23c-3789-45c4-9f1c-80395ffa984e", "verdict": "same", "problem": ""}
+{"id": "0f85501d1586293a", "verdict": "different", "problem": "drops the argument \"It's the oldest profession\" from the list of arguments the author rejects"}
+{"id": "10211475-9722-4d5b-b3ca-a57dc9b172ff", "verdict": "same", "problem": ""}
+{"id": "115e70a2c9784379", "verdict": "same", "problem": ""}
+{"id": "12405b92b3a3e527", "verdict": "different", "problem": "\"50 off wine\" becomes \"50% off wine\", an added unit; \"Had a late lunch at Luciano's - my first visit\" also becomes \"first visit after having a late lunch\", which changes the sequence."}
+{"id": "12d82842067f7e62", "verdict": "same", "problem": ""}
+{"id": "1331b6c5-54e8-4b48-9762-a036859c44a1", "verdict": "same", "problem": ""}
+{"id": "1333b435a3482107", "verdict": "same", "problem": ""}
+{"id": "14332677a8baa892", "verdict": "different", "problem": "\"can help children form a stronger connection\" became \"helps kids feel more connected\": the hedge \"can\" is changed to a definite claim"}
+{"id": "14ad916a-12e6-47d4-bdf5-c192619c0149", "verdict": "different", "problem": "\"one of the main reasons\" makes the claim stronger; the source says \"one of the reasons\"."}
+{"id": "160ed349d1ba2f1c", "verdict": "same", "problem": ""}
+{"id": "16cb814f-25c7-4b21-8b05-e835ba518158", "verdict": "different", "problem": "\"holed up at an American embassy\" becomes \"held at an American embassy\": he was sheltering there, not being held there."}
+{"id": "170b95e8-119a-4c6d-a7bf-773cdca0b4b5", "verdict": "same", "problem": ""}
+{"id": "1769a5f4-bec0-4451-94e4-5d82abee5484", "verdict": "same", "problem": ""}
+{"id": "179b1b2f-43d7-4ce0-a6ce-7c64f750f0c1", "verdict": "same", "problem": ""}
+{"id": "18e206d8-da28-498b-8d38-61e5bcc32733", "verdict": "different", "problem": "Source \"eyes half-closed\" becomes \"their eyes are closed\"; source \"they know beauty and freedom, love and friendliness\" becomes \"They know how beautiful and free they are, how loving and friendly they can be\", changing the meaning."}
+{"id": "1ce814f4-f589-441e-9328-34919d0a528f", "verdict": "different", "problem": "\"like a curse, like a rife\" became \"like a curse, like a gun\": the gun image is invented."}
+{"id": "1cfd823c-beb5-4df5-a24b-cef8cbcbb16c", "verdict": "different", "problem": "\"In the quiet hours before dawn\" changes the time from \"In the stillness of the morning\" as the sun rises; \"like a church bell\" invents a church; \"makes every heart feel better\" replaces \"fills the hearts of all who hear\"."}
+{"id": "1d007492794a51c1", "verdict": "same", "problem": ""}
+{"id": "1daf4e5b98863e72", "verdict": "same", "problem": ""}
+{"id": "1e88e695-4f10-488d-9c8a-ce0324fd39fc", "verdict": "same", "problem": ""}
+{"id": "1f328782258fb989", "verdict": "different", "problem": "Hedged \"some shows may have a built-in disadvantage\" and \"producers ... may take steps\" become definite \"Some programs give\" and \"the creators will use\"; certainty changed."}
+{"id": "1ff24fd4f47e07d1", "verdict": "same", "problem": ""}
+{"id": "201e2e6dd7a57df8", "verdict": "same", "problem": ""}
+{"id": "20b7a30363502c4f", "verdict": "different", "problem": "\"I just don't have the time to copy them today\" became \"I am too busy copying right now\" (meaning reversed), and \"review them as well\" became \"review them later\"."}
+{"id": "2152e4cfd844f868", "verdict": "different", "problem": "\"Bill told them about the kinds of fish he had caught\" changes who shows the fish (\"they have found\"); omits \"who recently returned from Alaska\""}
+{"id": "21a77e664f45f14c", "verdict": "different", "problem": "\"when Paul Lambert was sacked\" changed to \"while Paul Lambert was leaving\" (being fired vs. leaving)"}
+{"id": "2360f144acfbab11", "verdict": "same", "problem": ""}
+{"id": "2434744a9e5fcc91", "verdict": "same", "problem": ""}
+{"id": "2573b8dafef11770", "verdict": "same", "problem": ""}
+{"id": "258de527cedae326", "verdict": "different", "problem": "\"deemed the name inappropriate\" became \"thought the name was too risky\", which changes the reason, and \"overseeing and organizing names\" became \"making sure names work\"."}
+{"id": "2618bc8935339118", "verdict": "different", "problem": "Drops the detail \"the 26-year-old running back\" (McCoy's age)."}
+{"id": "28c9da9ad8318746", "verdict": "different", "problem": "\"find methylation domains\" drops the hedge \"potentially identify\""}
+{"id": "28d7d85ee768679c", "verdict": "same", "problem": ""}
+{"id": "2cc75a1449f66035", "verdict": "different", "problem": "\"her son's first visit\" became \"his son's first trip\", which changes the parent's gender"}
+{"id": "2d6831988e306e2c", "verdict": "same", "problem": ""}
+{"id": "2dd82c3b26bd52dc", "verdict": "same", "problem": ""}
+{"id": "2e64ca1642c731b8", "verdict": "different", "problem": "\"early days\" becomes \"first few months\" (invented timeframe); \"some sadness\" becomes \"sadness\" and \"some may experience\" becomes \"some will feel\" (degree/certainty changed)"}
+{"id": "2edf2223-ce88-495a-80ae-a5e0a535b5ae", "verdict": "same", "problem": ""}
+{"id": "2f691da6-fe8e-4633-b950-68ed060663bf", "verdict": "same", "problem": ""}
+{"id": "2fc94e21dc70a520", "verdict": "same", "problem": ""}
+{"id": "30431574-b4ac-4fb2-b6c1-0eb959f4835a", "verdict": "same", "problem": ""}
+{"id": "32147d49f2f21350", "verdict": "same", "problem": ""}
+{"id": "352a5bc29423ad67", "verdict": "same", "problem": ""}
+{"id": "3550d8c2-333f-44e1-9bc5-0d2979444641", "verdict": "same", "problem": ""}
+{"id": "377eb593-9983-43ac-bef5-10583750586b", "verdict": "different", "problem": "\"The government has been urged\" (unspecified who) became \"Officials are asking the government\": invents who is urging."}
+{"id": "38501323f3324d77", "verdict": "different", "problem": "\"three different institutions\" changed to \"three separate universities\" (more specific than the source); the \"EPA-7B site\" name is dropped."}
+{"id": "3870f7479a8db938", "verdict": "same", "problem": ""}
+{"id": "38ea9c0c5f278d9e", "verdict": "same", "problem": ""}
+{"id": "3a59c889-6288-4044-937c-5f20389b035e", "verdict": "same", "problem": ""}
+{"id": "3a68183fc607d9c2", "verdict": "same", "problem": ""}
+{"id": "3cc1b4a2-6b83-4dda-9581-df8fd188ba8d", "verdict": "different", "problem": "\"his obsession threatens to consume him completely\" becomes \"his crazy thoughts were going to kill him\", a stronger, more certain claim; \"becomes a celebrity in the perfume industry\" reduced to \"his fame grew\"."}
+{"id": "3e1bba5325f27aff", "verdict": "same", "problem": ""}
+{"id": "3ef152f9-5e40-482e-8747-28f9fd1480c8", "verdict": "same", "problem": ""}
+{"id": "41b8b2b92fc08c0b", "verdict": "same", "problem": ""}
+{"id": "41cd39eb17b377fb", "verdict": "same", "problem": ""}
+{"id": "41e0bd30-ba67-4fac-8635-f69578ae109a", "verdict": "same", "problem": ""}
+{"id": "42afe4dc-ff4b-47fd-852d-7b83d273c454", "verdict": "different", "problem": "Source says Reid is the person \"to whom he was previously an artist\"; target says \"where he worked before\", changing the relationship from being Reid's artist to having worked at the group."}
+{"id": "42e81c0ad52e19df", "verdict": "same", "problem": ""}
+{"id": "436d694f506644e1", "verdict": "different", "problem": "\"This departure occurred because it was previously agreed\" invents a cause: the source says only that the visit had been agreed, not that this caused him to pull out."}
+{"id": "4515d2697bfe53e5", "verdict": "same", "problem": ""}
+{"id": "45a9a520562a4f58", "verdict": "same", "problem": ""}
+{"id": "46dd4e5b8714f88e", "verdict": "different", "problem": "\"right to be heard before any decision affecting their rights\" becomes \"before anything changes their lives\", and \"seek recourse\" becomes \"go to court\"; specifics changed."}
+{"id": "477c4e1663406600", "verdict": "same", "problem": ""}
+{"id": "47918d968206ebd3", "verdict": "same", "problem": ""}
+{"id": "4982e4ca6fe7e9ce", "verdict": "same", "problem": ""}
+{"id": "4a6ae4e5-deb9-4b57-a378-512b64b0ec17", "verdict": "same", "problem": ""}
+{"id": "4b7effd6-6610-4e0b-acde-c7906eba6f72", "verdict": "different", "problem": "\"show that it can be learned\" and \"We show\" became \"prove\": certainty is raised"}
+{"id": "4db18b7ce1d13a56", "verdict": "same", "problem": ""}
+{"id": "4de68e3b63d3dc7e", "verdict": "same", "problem": ""}
+{"id": "4e4badb9b71e9d01", "verdict": "same", "problem": ""}
+{"id": "4e8be231-90c8-47fd-94fd-e883b00be0ee", "verdict": "same", "problem": ""}
+{"id": "4f8ab6dd5edb470f", "verdict": "same", "problem": ""}
+{"id": "4fa93f35cfc8a49c", "verdict": "same", "problem": ""}
+{"id": "51261e26-32dd-4884-9555-9bac2cbd761a", "verdict": "same", "problem": ""}
+{"id": "513e6b6515bad5a0", "verdict": "same", "problem": ""}
+{"id": "51816b8e-b5b4-4b13-9d0e-922d71ac0bf8", "verdict": "different", "problem": "\"robots and non-robotic agents\" becomes \"robots and human-like machines\", which changes the detail; \"results show\" becomes \"findings prove\", which overstates certainty."}
+{"id": "5193b714-7edc-4707-a62a-b387eca20e77", "verdict": "same", "problem": ""}
+{"id": "51ca547d-385c-4560-87ce-95daff4e3346", "verdict": "same", "problem": ""}
+{"id": "52caa4bd556df3bc", "verdict": "same", "problem": ""}
+{"id": "52faeaa9749b7f4e", "verdict": "different", "problem": "The assertion \"It cannot be right that we have an equalities minister whose own department doesn't recognise these issues\" becomes the hypothetical \"It would be wrong if ... ignores these problems\"; the committee name also drops \"economy\"."}
+{"id": "5313179d7a7f188c", "verdict": "same", "problem": ""}
+{"id": "547d2725-b21d-4e1a-9e82-70292afdb758", "verdict": "same", "problem": ""}
+{"id": "54a5fd8193682062", "verdict": "same", "problem": ""}
+{"id": "55d4bd41-d224-4428-92b9-99deebf9daf9", "verdict": "same", "problem": ""}
+{"id": "563602ae-4047-40dd-a8f2-d358c2925a24", "verdict": "different", "problem": "Leaves out the book title \"The Turquoise\"."}
+{"id": "569a8003286dbfbe", "verdict": "different", "problem": "\"14 cup (60 ml)\" becomes \"14 cups\"; the 60 ml amount is dropped and the quantity is changed"}
+{"id": "56d2e6739922758a", "verdict": "same", "problem": ""}
+{"id": "57a840b43717e64c", "verdict": "same", "problem": ""}
+{"id": "599e7cd4a6f50885", "verdict": "same", "problem": ""}
+{"id": "59c880bcf5634d78", "verdict": "same", "problem": ""}
+{"id": "5b8736f72f30e0aa", "verdict": "different", "problem": "Source says loss \"has been suggested to occur through various mechanisms, one of which is\" cytolytic cell-induced apoptosis; target raises certainty to \"Researchers have found that smooth muscle cells ... die because of cytolytic cells\"."}
+{"id": "5c0d8b89-8b0a-4a8d-92f1-799da74177af", "verdict": "different", "problem": "Source says the girl is \"in love with her school romance\"; target says she \"was obsessed with\" it, changing the degree and nature of her feeling."}
+{"id": "5c6ab93fd17f5389", "verdict": "same", "problem": ""}
+{"id": "5e4cbb4e-f1e3-4cbb-9943-728f60411c81", "verdict": "same", "problem": ""}
+{"id": "5eaca40862878d41", "verdict": "same", "problem": ""}
+{"id": "602087748deecd12", "verdict": "different", "problem": "\"measured ten days after\" changes \"up to 10 days after\""}
+{"id": "60e4d3ba-731b-48ce-b0c1-791391fd69f8", "verdict": "different", "problem": "\"He said, \\\"I am very excited to be working with David Yates again,\\\" according to Warner Bros president Alan Horn\" muddles who said it, implying Yates spoke; source attributes the quote to Alan Horn."}
+{"id": "61bb7e3f-aff0-4d96-b942-8b9543e2342c", "verdict": "different", "problem": "Source theme \"female friendships\" changed to \"the bonds between sisters\"."}
+{"id": "6228c32c-3a82-4fc1-b403-56485551bbde", "verdict": "same", "problem": ""}
+{"id": "626e6e95836ca2b8", "verdict": "different", "problem": "\"Gold told reporters in 2006\" invents an audience; the source only says \"Gold stated in 2006\"."}
+{"id": "63ea2ef6-5175-4ba7-9026-325f10cb452e", "verdict": "same", "problem": ""}
+{"id": "64bc1c93-631c-484c-9a70-7b65d9529fff", "verdict": "same", "problem": ""}
+{"id": "64d56836-df7f-4e28-a604-0cb4549982a3", "verdict": "same", "problem": ""}
+{"id": "6624d2da6da813e3", "verdict": "same", "problem": ""}
+{"id": "669675c03b700b37", "verdict": "same", "problem": ""}
+{"id": "66d5329a5f0cfa7c", "verdict": "same", "problem": ""}
+{"id": "6749703e-e4c5-4cbd-8d14-812a8b2675a6", "verdict": "different", "problem": "\"limited release over Halloween\" becomes \"short run before Halloween\" (timing changed); \"industry experts predicting\" becomes \"Fear is going to keep doing well\" (certainty raised)"}
+{"id": "681503be-8032-4c11-9b79-aff1f3d65c23", "verdict": "same", "problem": ""}
+{"id": "68958492ba097c0e", "verdict": "same", "problem": ""}
+{"id": "69353bde5276105f", "verdict": "same", "problem": ""}
+{"id": "698313d8-487d-491c-b265-af5e023bdfb7", "verdict": "different", "problem": "drops \"important for public accountability\"; the target keeps only public understanding"}
+{"id": "6a77959d1357037e", "verdict": "same", "problem": ""}
+{"id": "6af081998baf7915", "verdict": "same", "problem": ""}
+{"id": "6b323e3c335f67c3", "verdict": "same", "problem": ""}
+{"id": "6caabcbd-350c-42b0-8045-0cfc6647a07b", "verdict": "same", "problem": ""}
+{"id": "6cd22f68-96bd-4843-b1f7-7fd84ad6543d", "verdict": "same", "problem": ""}
+{"id": "6cddea5c08698b1c", "verdict": "same", "problem": ""}
+{"id": "6df869423e43b0e1", "verdict": "same", "problem": ""}
+{"id": "6f81cfaa0f450b0c", "verdict": "same", "problem": ""}
+{"id": "704d74e17bcc389c", "verdict": "same", "problem": ""}
+{"id": "705dad0188f8f74d", "verdict": "different", "problem": "Drops \"8-division world champion\" and changes \"expected to draw a new record in terms of audience and revenue\" to \"a lot more viewers and money\" (record claim lost)."}
+{"id": "71254ad4e4605f0c", "verdict": "same", "problem": ""}
+{"id": "7222254b1ce33be8", "verdict": "same", "problem": ""}
+{"id": "72582c79-ad37-4176-ae6a-c3bb3880856b", "verdict": "different", "problem": "\"a weekend of intense fighting\" became \"a week of heavy fighting\", which changes the time period"}
+{"id": "73421e43-a5ff-42df-af0c-30d88d60b9ec", "verdict": "same", "problem": ""}
+{"id": "763c0584-ba07-48b6-bf4e-bf3f50bcf1f0", "verdict": "different", "problem": "\"a strange wanderer who says he knows\" adds a male gender to the traveler; the source's \"mysterious traveler\" has no gender."}
+{"id": "7643b5ed-31a7-409c-9d37-1c4af5b6ccc9", "verdict": "different", "problem": "Drops the detail that experiments used \"2D and 3D pairs of images\"; target only says \"matching pairs of images\"."}
+{"id": "768770b1-5e86-4ab9-a66c-3181d9d8e7ee", "verdict": "different", "problem": "Target invents that Calum \"has been gone for years after his wife left him\" (source: invalid whose wife left him) and drops \"invalid\"; \"siblings\" becomes \"brothers\", changing Eilidh's gender."}
+{"id": "76946aa27444e88d", "verdict": "same", "problem": ""}
+{"id": "76d1b9ec-1adc-433c-a83e-c91715a4263c", "verdict": "different", "problem": "\"matches the accuracy of synchronized SGD in finite time\" became \"in the same amount of time\" (changed claim); \"eliminating the need for explicit synchronization\" became \"without needing anyone to talk to anyone else\" (overstated: communication is reduced, not removed)"}
+{"id": "7738e393-278e-4199-93f1-a7bd6a1bc47e", "verdict": "same", "problem": ""}
+{"id": "78421b6c-eb2b-4839-b121-1a91192389c4", "verdict": "different", "problem": "\"The test results prove\" raises certainty from \"results show\"; \"finally makes\" adds a claim"}
+{"id": "7921d907d750d79f", "verdict": "same", "problem": ""}
+{"id": "7a566eb97f16b739", "verdict": "different", "problem": "\"Your Hairs may Need Some TLC\" became \"Your Hair Needs Some Care\": certainty raised from \"may\" to definite."}
+{"id": "7b8d0f76-8d0d-4307-8f9b-911712b66667", "verdict": "same", "problem": ""}
+{"id": "7bd2f1e0-1c98-4024-8132-183ab7166793", "verdict": "same", "problem": ""}
+{"id": "7f92acb16e3b3b84", "verdict": "different", "problem": "Drops \"An advocate for diversity and inclusion\"; recasts \"creating sustainable impacts within the tech industry and beyond\" as invented \"trying to show that technology can also do good things outside of the office\"."}
+{"id": "81d897a3-5602-4ee7-a6a2-3820791f46a8", "verdict": "same", "problem": ""}
+{"id": "8294c1ef6fa6d614", "verdict": "same", "problem": ""}
+{"id": "839585af-ad65-43be-8d36-46c2c746f491", "verdict": "same", "problem": ""}
+{"id": "83b52dec4900cab0", "verdict": "same", "problem": ""}
+{"id": "846312e0-95ee-47ee-b144-fff8a188efae", "verdict": "same", "problem": ""}
+{"id": "853c46c1f643bd6c", "verdict": "same", "problem": ""}
+{"id": "860c18933b3dc126", "verdict": "same", "problem": ""}
+{"id": "8944b6b27ec21f30", "verdict": "same", "problem": ""}
+{"id": "89ca46467ba4dc14", "verdict": "same", "problem": ""}
+{"id": "89d5e54c02ad5509", "verdict": "same", "problem": ""}
+{"id": "8a4795b53b1b490e", "verdict": "same", "problem": ""}
+{"id": "8ad511a93f29a27b", "verdict": "same", "problem": ""}
+{"id": "8cb50166fa76185a", "verdict": "same", "problem": ""}
+{"id": "8d48dbf810c95801", "verdict": "same", "problem": ""}
+{"id": "8d8719c639e02011", "verdict": "same", "problem": ""}
+{"id": "8f7a5cf43db2e3a5", "verdict": "same", "problem": ""}
+{"id": "90a0c0353c9d8e90", "verdict": "same", "problem": ""}
+{"id": "91f57194-95a6-4454-a454-56f6429d69ea", "verdict": "same", "problem": ""}
+{"id": "9209754b0bd079db", "verdict": "same", "problem": ""}
+{"id": "93a59d66-3a8f-495a-a503-1af67dc8f278", "verdict": "same", "problem": ""}
+{"id": "93ff549fdddffd76", "verdict": "different", "problem": "The \"Person1:\" / \"Person2:\" labels are removed, so a two-person debate reads as one speaker, which changes who said what."}
+{"id": "9438c777e908cd40", "verdict": "same", "problem": ""}
+{"id": "962313f4-1630-403d-9680-17c3aab51682", "verdict": "same", "problem": ""}
+{"id": "967b3eb35352ea86", "verdict": "same", "problem": ""}
+{"id": "96d9f359c7f94ef5", "verdict": "different", "problem": "\"in a way that could make it useful for medical imaging\" became \"in a way that makes it useful\": the hedge \"could\" is changed to a definite claim"}
+{"id": "970442e1a4260544", "verdict": "same", "problem": ""}
+{"id": "98298726bc7d86e4", "verdict": "same", "problem": ""}
+{"id": "985b03df-fa53-4f22-bdb0-84170d386e6b", "verdict": "same", "problem": ""}
+{"id": "99d41c4cf45c0ca4", "verdict": "same", "problem": ""}
+{"id": "9b66c666-52e5-4006-a577-99736bea9b1d", "verdict": "same", "problem": ""}
+{"id": "9b73a73f6d839a78", "verdict": "same", "problem": ""}
+{"id": "9c1963c80b8542e4", "verdict": "same", "problem": ""}
+{"id": "9cbfe6fe19a7d29d", "verdict": "different", "problem": "\"a lot of me thought\" became \"many people thought\": the opinion is moved from the writer to other people."}
+{"id": "9d10145f057f56a4", "verdict": "same", "problem": ""}
+{"id": "9d70a180-c956-4a99-84a9-eed1bc217ee3", "verdict": "different", "problem": "\"wants to go home to the Philippines\" is invented: the source says only that he longs for the warmth and sun of his homeland, not that he wants to return"}
+{"id": "9e230e99-186c-4af0-bb55-0db814da1f0b", "verdict": "different", "problem": "\"orphaned and sent to live with her grandparents\" becomes \"left alone and moved to a tiny village\", dropping that she lives with her grandparents."}
+{"id": "9e3651da-5208-4de4-9fa6-2a1da9976b0a", "verdict": "same", "problem": ""}
+{"id": "9e70a9fc-f1e0-44c1-b345-9802e9d76d58", "verdict": "different", "problem": "\"he never feels safe\" is invented; \"beloved pet\" changed to \"a dog\" (invented detail)."}
+{"id": "9f36e0542c6af442", "verdict": "same", "problem": ""}
+{"id": "a0d3bf747206ef8d", "verdict": "same", "problem": ""}
+{"id": "a38f7922-f963-4ebf-902f-c6b75843d0d4", "verdict": "same", "problem": ""}
+{"id": "a3b9ab67-3af3-4962-a0f5-5a680d01b55f", "verdict": "same", "problem": ""}
+{"id": "a481dc6edb507a12", "verdict": "different", "problem": "\"could not get any worse\" became \"could never get better\", which changes the meaning; \"publicized in all the right places\" became \"advertised everywhere\""}
+{"id": "a53ff0fcd3847c4e", "verdict": "same", "problem": ""}
+{"id": "a58d59cf1ea5da2a", "verdict": "same", "problem": ""}
+{"id": "a6a7b3178c371f59", "verdict": "different", "problem": "The closing point that respect is \"essential for creating a compassionate and just society\" is dropped; the target keeps only \"It is vital to treat everyone with kindness and respect\"."}
+{"id": "a7963682-a379-4649-892d-33d466e5bb11", "verdict": "different", "problem": "\"the world is gripped by an authoritarian\" becomes \"held together by an authoritarian regime\"; \"free to realize their full potential as individuals\" becomes \"free to do whatever they want\"; the realization that he was fighting \"not for liberty\" is dropped."}
+{"id": "a98dc9c2-5181-41cc-826f-85378a608ce2", "verdict": "same", "problem": ""}
+{"id": "a9aabd6f734ce7df", "verdict": "same", "problem": ""}
+{"id": "aafcd0f3efa68792", "verdict": "same", "problem": ""}
+{"id": "ae766ad8072c7ab7", "verdict": "different", "problem": "Adds \"No, that isn't right\", a claim the source does not make after \"It's never God, is it?\""}
+{"id": "afab8713-69c7-454a-aea0-f47ec33a2767", "verdict": "same", "problem": ""}
+{"id": "b02e87527876f57d", "verdict": "same", "problem": ""}
+{"id": "b161e95c6c9bb561", "verdict": "different", "problem": "\"She stated\" changes the lawyer's gender from \"He said\""}
+{"id": "b16dcfe7-9b81-4545-93d3-59293403ed07", "verdict": "same", "problem": ""}
+{"id": "b1ac20786fb2426f", "verdict": "different", "problem": "\"These habits can be tricked\" changes \"patterns can be exploited\""}
+{"id": "b37fff98f29f241c", "verdict": "same", "problem": ""}
+{"id": "b44f1ba8-d7e3-4b0d-ba14-dc533ac228f9", "verdict": "same", "problem": ""}
+{"id": "b6c52473c256995e", "verdict": "same", "problem": ""}
+{"id": "b92d967a582545bf", "verdict": "different", "problem": "\"since I started my job seven years ago\" invents that the job started then; source only says \"for the last 7 years for lunch when in the office\"."}
+{"id": "b94d4d1a4102ed49", "verdict": "same", "problem": ""}
+{"id": "b9ffeb5b-bfda-4cd1-88d5-f1cc3be7b75e", "verdict": "different", "problem": "Adds \"because organs are too similar at the pixel level\" as the reason direct application is difficult; the source gives voxel-level similarity, not pixel level, and does not attach this cause to that sentence."}
+{"id": "bb6f6934700b6387", "verdict": "different", "problem": "\"Upon entering her property, officers were astounded\" became \"When she walked into her property, officers were shocked\": who entered is changed to the woman."}
+{"id": "bc339fd702e15751", "verdict": "same", "problem": ""}
+{"id": "bc608f53777967e5", "verdict": "same", "problem": ""}
+{"id": "bde47bc5-1cc7-4770-80fe-b2e8d6a5144a", "verdict": "different", "problem": "\"dislocated shoulder\" became \"broken shoulder\", which changes the injury"}
+{"id": "bee6074e2414f865", "verdict": "different", "problem": "Source \"their resources would be better utilized elsewhere\" becomes \"their money would be better spent on other things\", narrowing resources to money."}
+{"id": "c0535481ca3b4337", "verdict": "same", "problem": ""}
+{"id": "c0888876-c112-456f-80ea-9d29dfbbb90e", "verdict": "different", "problem": "Source places the garden in Chicago (\"A garden in Chicago's form\"); the target drops this. Also \"Birds fly away singing\" adds birds leaving."}
+{"id": "c3385fa81c9fb04b", "verdict": "same", "problem": ""}
+{"id": "c3c680247ac463e6", "verdict": "same", "problem": ""}
+{"id": "c490072d51bdedd4", "verdict": "same", "problem": ""}
+{"id": "c4dfb267abd9c013", "verdict": "different", "problem": "\"highlights the need\" became \"proves that we need\", which raises the certainty"}
+{"id": "c5174bf4-fa0e-4a24-aa96-0b0b1031b2d9", "verdict": "different", "problem": "\"reaches the best possible results\" overstates the source's \"achieves state-of-the-art performance\", which means best among current methods, not best possible."}
+{"id": "c56812694518fb2b", "verdict": "different", "problem": "\"by about two orders of magnitude\" became \"more than two times better\", a wrong amount; also \"can only be slightly improved\" became \"costs too much\", which drops the point that the gain is only slight"}
+{"id": "c68b013dc6b4c665", "verdict": "different", "problem": "Certainty weakened: \"will definitely appreciate\" became \"will probably enjoy\"."}
+{"id": "c6c3ca7fdbf98ecb", "verdict": "different", "problem": "Source \"has many of them\" becomes \"has most of those reasons\"; \"unlikely to fail\" becomes \"very unlikely to fail\", changing degree."}
+{"id": "c6f49cf8-292e-4b8f-be46-67e17bc16d53", "verdict": "same", "problem": ""}
+{"id": "c79ddce9-49f9-4ba6-b1a9-6fac741dffeb", "verdict": "different", "problem": "Sarah's \"personal life\" is changed to \"family\"."}
+{"id": "c8025eb1cc514863", "verdict": "same", "problem": ""}
+{"id": "c94868ea4ecfcbf4", "verdict": "same", "problem": ""}
+{"id": "cb5f314da900437c", "verdict": "same", "problem": ""}
+{"id": "cc1e1629038d6957", "verdict": "same", "problem": ""}
+{"id": "ccb59ab4496cbe16", "verdict": "same", "problem": ""}
+{"id": "cd1bd8674ca5a41d", "verdict": "different", "problem": "\"digitized audiovisual recordings\" becomes \"digital movies and TV shows\", an invented specific detail."}
+{"id": "cdbfddca6263d0b9", "verdict": "same", "problem": ""}
+{"id": "ce385d88-6533-484d-b8a9-0d525eae2fd0", "verdict": "same", "problem": ""}
+{"id": "cea75ea14e6ab58f", "verdict": "same", "problem": ""}
+{"id": "cf28c0b18bfd5174", "verdict": "different", "problem": "Drops what she yelled, \"May others insult the size of your genitals!\", replacing it with generic \"shouting\"."}
+{"id": "d12ce8367bd41c90", "verdict": "same", "problem": ""}
+{"id": "d1ac43209c920099", "verdict": "same", "problem": ""}
+{"id": "d247b735eaf8b2cf", "verdict": "same", "problem": ""}
+{"id": "d2d41bf355c90272", "verdict": "different", "problem": "\"could not be more dead set against it\" weakened to \"far less inclined to do so\" (degree change)"}
+{"id": "d2fa007dd1e35d23", "verdict": "same", "problem": ""}
+{"id": "d2fe0b67-c370-4096-929b-251ac28e6834", "verdict": "same", "problem": ""}
+{"id": "d30cd29f-5371-4949-9ead-d86a0da48c4f", "verdict": "same", "problem": ""}
+{"id": "d3d967b0859acd38", "verdict": "same", "problem": ""}
+{"id": "d41a3ee0500acdea", "verdict": "different", "problem": "\"keeping Marouane Fellaini out of the game\" changed to \"keep Marouane Fellaini from scoring\", a narrower, different claim."}
+{"id": "d63d79ccbc5d359a", "verdict": "same", "problem": ""}
+{"id": "d6510caf-7254-4eaf-a7c6-b83274619f6b", "verdict": "same", "problem": ""}
+{"id": "d801a738-5c1d-4d23-a519-86a5d8eadf35", "verdict": "same", "problem": ""}
+{"id": "d954c8843f5b7621", "verdict": "same", "problem": ""}
+{"id": "da4306ada443f4b1", "verdict": "same", "problem": ""}
+{"id": "dab8ac9b-0e04-491a-9a08-65c93e7fde62", "verdict": "same", "problem": ""}
+{"id": "db65607a-6dcf-45a7-afeb-2b9cb47375f7", "verdict": "same", "problem": ""}
+{"id": "dcb8b25b-193c-4599-864a-dc5434a1f25e", "verdict": "same", "problem": ""}
+{"id": "ddd27f2d0a8afd45", "verdict": "same", "problem": ""}
+{"id": "dde6fe5ac59ab9f8", "verdict": "same", "problem": ""}
+{"id": "dfac487a5314247c", "verdict": "same", "problem": ""}
+{"id": "dfbe9bdf-d857-40ea-a5f6-3a0bd5b6207a", "verdict": "same", "problem": ""}
+{"id": "e10bd6add7bb8706", "verdict": "same", "problem": ""}
+{"id": "e144eaef-8bde-4ed5-b671-987bae5244e6", "verdict": "same", "problem": ""}
+{"id": "e167fde5-cc6e-4da1-b6dc-fa2bf0bfe066", "verdict": "same", "problem": ""}
+{"id": "e1de33fea114a1ac", "verdict": "same", "problem": ""}
+{"id": "e45917048f445573", "verdict": "same", "problem": ""}
+{"id": "e53357962c5861ba", "verdict": "different", "problem": "drops \"who killed Edinburgh woman Suzanne Pilley\", the key fact of who Gilroy is and what he did"}
+{"id": "e5b71a43-aa61-46db-8898-1b0a605baa06", "verdict": "same", "problem": ""}
+{"id": "e683449c06fe7c49", "verdict": "same", "problem": ""}
+{"id": "e7fb72260775fdf2", "verdict": "same", "problem": ""}
+{"id": "e936efb4c648b857", "verdict": "different", "problem": "\"long been in the full-fledged stage of miniaturisation\" became \"has long been fully miniaturized\": an ongoing stage is turned into a finished result."}
+{"id": "eade0318c16cc679", "verdict": "different", "problem": "\"should help\" raises certainty from \"could help\"; \"this antibiotic\" adds a detail not in source"}
+{"id": "eb2038cb-26f3-43ca-b955-f76a2142057f", "verdict": "same", "problem": ""}
+{"id": "eca0e1310bdfb5cb", "verdict": "different", "problem": "Source \"begins to sharpen his scythe\" becomes \"starts cutting\", changing the action."}
+{"id": "ed3bfc942a13f6bd", "verdict": "different", "problem": "\"entrust some MSPs\" became \"Parties hire some members\": invents hiring."}
+{"id": "ed69faeb-a51e-4125-9038-e16b2443ed63", "verdict": "same", "problem": ""}
+{"id": "ef89eeb4-a75a-4574-9169-9ee498f792f5", "verdict": "same", "problem": ""}
+{"id": "f0043b49d50bd791", "verdict": "same", "problem": ""}
+{"id": "f047657a-b83d-41f5-8def-6c848e959c26", "verdict": "same", "problem": ""}
+{"id": "f052070a0e938c11", "verdict": "different", "problem": "\"hitting kids hurts their mental health\" states as certain what the source hedges as \"can be detrimental to a child's mental health\"."}
+{"id": "f0c3c3b66ab784b5", "verdict": "same", "problem": ""}
+{"id": "f26cb5a3fef64cf7", "verdict": "same", "problem": ""}
+{"id": "f2f4b845cdcad8bf", "verdict": "same", "problem": ""}
+{"id": "f3468a2d705d0aaa", "verdict": "same", "problem": ""}
+{"id": "f4b4268cf097670c", "verdict": "different", "problem": "\"simple rules\" changes \"consistent rules\""}
+{"id": "f4d099af-2495-4785-a18e-3304ffe07b91", "verdict": "different", "problem": "\"affecting thousands of animals\" became \"killing thousands of animals\", which changes the claim"}
+{"id": "f5c5b888a305f65f", "verdict": "same", "problem": ""}
+{"id": "f781bd2fb72c5dc9", "verdict": "same", "problem": ""}
+{"id": "fb98512dd565c6ad", "verdict": "same", "problem": ""}
+{"id": "fbae2524bde58bce", "verdict": "same", "problem": ""}
+{"id": "fbe79f22-a475-4f2c-9c66-4bd8b7eeb711", "verdict": "same", "problem": ""}
+{"id": "ff19f4d75629abe2", "verdict": "same", "problem": ""}
+{"id": "ffb6722b7de70f05", "verdict": "same", "problem": ""}
